@@ -13,6 +13,7 @@ from pathlib import Path
 from data import mojang_reports as mr
 from data.recipes_raw_mats_database_builder import generate_raw_materials_table_dict
 from data.versioned_game_data import load_baseline_payload, save_versioned_json
+from scripts.update_version_refs import update_version_refs
 from src.constants import LIMTED_STACKS_NAME, MC_DOWNLOADS_DIR, RAW_MATS_TABLE_NAME
 from src.resource_path import resource_path
 
@@ -46,6 +47,8 @@ def build_version(version: str, work_dir: Path | None = None, *, save: bool = Tr
             _, limited_diff = save_versioned_json(version, LIMTED_STACKS_NAME, limited_stacks)
             _, raw_diff = save_versioned_json(version, RAW_MATS_TABLE_NAME, raw_table)
             logging.info("Saved %d limited-stack and %d recipe changes", len(limited_diff), len(raw_diff))
+            if changed := update_version_refs(version):
+                logging.info("Set default version to %s in %s", version, ", ".join(changed))
         return raw_table, limited_stacks
     finally:
         shutil.rmtree(recipe_dir.parent, ignore_errors=True)

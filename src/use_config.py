@@ -3,13 +3,13 @@
 import json
 
 from src.resource_path import resource_path
-from src.constants import PROGRAM_VERSION, CONFIG_PATH
+from src.constants import BACKUP_VERSION, PROGRAM_VERSION, CONFIG_PATH
 
 DF_CONFIG = {
     "program_version": PROGRAM_VERSION,
     "declined_latest_program_version": False, # XXX rn this will never show up if the user declines
-    "selected_mc_version": "26.3",
-    "latest_mc_version": "26.3",
+    "selected_mc_version": BACKUP_VERSION,
+    "latest_mc_version": BACKUP_VERSION,
     "declined_latest_mc_version": False # change this to a timestamp or something
 }
 

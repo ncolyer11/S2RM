@@ -24,7 +24,7 @@ This tool automates the process of converting Litematica material lists into the
 
 ## Supported Minecraft Versions
 
-1.21.2 through 26.3 (every release in between), with 26.3 as the default. Pick a version under `Edit` > version. Newer releases are added to this repo after they come out and the program picks them up automatically. Snapshots, joke versions and modded content are not supported.
+1.21.2 through 26.4 (every release in between), with 26.4 as the default. Pick a version under `Edit` > version. Newer releases are added to this repo after they come out and the program picks them up automatically. Snapshots, joke versions and modded content are not supported.
 
 ## Usage
 

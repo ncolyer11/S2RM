@@ -13,7 +13,7 @@ MC_DOWNLOADS_DIR = "mc_downloads"
 CONFIG_PATH = "src/config.json"
 ICON_PATH = "src/icon.ico"
 
-BACKUP_VERSION = "26.3"
+BACKUP_VERSION = "26.4"
 ITEMS_JSON = "items.json"
 BLOCKS_JSON = "blocks.json"
 ENTITIES_JSON = "entities.json"
