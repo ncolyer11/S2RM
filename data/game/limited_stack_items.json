@@ -1,5 +1,9 @@
 {
-    "version": "26.3",
+    "version": "26.4",
+    "26.4": {
+        "ice_ball": 16,
+        "music_disc_flurry": 1
+    },
     "26.3": {
         "black_cushion": 16,
         "blue_cushion": 16,

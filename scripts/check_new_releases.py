@@ -64,6 +64,7 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     ok = check_once()
     while args.watch:
+        logging.info("Next check in %d minutes", CHECK_INTERVAL_SECONDS // 60)
         time.sleep(CHECK_INTERVAL_SECONDS)
         ok = check_once()
     if not ok:

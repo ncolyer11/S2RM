@@ -1,5 +1,175 @@
 {
-    "version": "26.3",
+    "version": "26.4",
+    "26.4": {
+        "brittle_ice": [
+            {
+                "item": "brittle_ice",
+                "quantity": 1.0
+            }
+        ],
+        "calcite_pillar": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "calcite_slab": [
+            {
+                "item": "calcite",
+                "quantity": 0.5
+            }
+        ],
+        "calcite_stairs": [
+            {
+                "item": "calcite",
+                "quantity": 1.5
+            }
+        ],
+        "calcite_wall": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "chiseled_packed_ice": [
+            {
+                "item": "ice",
+                "quantity": 9.0
+            }
+        ],
+        "chiseled_soulshale": [
+            {
+                "item": "chiseled_soulshale",
+                "quantity": 1.0
+            }
+        ],
+        "frostbite_spawn_egg": [
+            {
+                "item": "frostbite_spawn_egg",
+                "quantity": 1.0
+            }
+        ],
+        "ice_ball": [
+            {
+                "item": "ice_ball",
+                "quantity": 1.0
+            }
+        ],
+        "ice_crystal": [
+            {
+                "item": "ice_crystal",
+                "quantity": 1.0
+            }
+        ],
+        "icicle": [
+            {
+                "item": "icicle",
+                "quantity": 1.0
+            }
+        ],
+        "music_disc_flurry": [
+            {
+                "item": "music_disc_flurry",
+                "quantity": 1.0
+            }
+        ],
+        "packed_ice_brick_slab": [
+            {
+                "item": "ice",
+                "quantity": 4.5
+            }
+        ],
+        "packed_ice_brick_stairs": [
+            {
+                "item": "ice",
+                "quantity": 13.5
+            }
+        ],
+        "packed_ice_brick_wall": [
+            {
+                "item": "ice",
+                "quantity": 9.0
+            }
+        ],
+        "packed_ice_bricks": [
+            {
+                "item": "ice",
+                "quantity": 9.0
+            }
+        ],
+        "polished_calcite": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "polished_calcite_brick_slab": [
+            {
+                "item": "calcite",
+                "quantity": 0.5
+            }
+        ],
+        "polished_calcite_brick_stairs": [
+            {
+                "item": "calcite",
+                "quantity": 1.5
+            }
+        ],
+        "polished_calcite_brick_wall": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "polished_calcite_bricks": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "polished_calcite_slab": [
+            {
+                "item": "calcite",
+                "quantity": 0.5
+            }
+        ],
+        "polished_calcite_stairs": [
+            {
+                "item": "calcite",
+                "quantity": 1.5
+            }
+        ],
+        "polished_calcite_wall": [
+            {
+                "item": "calcite",
+                "quantity": 1.0
+            }
+        ],
+        "snow_brick_slab": [
+            {
+                "item": "snowball",
+                "quantity": 2.0
+            }
+        ],
+        "snow_brick_stairs": [
+            {
+                "item": "snowball",
+                "quantity": 6.0
+            }
+        ],
+        "snow_brick_wall": [
+            {
+                "item": "snowball",
+                "quantity": 4.0
+            }
+        ],
+        "snow_bricks": [
+            {
+                "item": "snowball",
+                "quantity": 4.0
+            }
+        ]
+    },
     "26.3": {
         "abandoned_camp_map": [
             {
